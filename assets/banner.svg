@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300" role="img" aria-label="Awesome Mobile Network Optimization SDK">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131c31"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0.92"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Dynamic Background Layer: Animated QUIC/HTTP3 Network Streams -->
+  <g fill="none" stroke-linecap="round" opacity="0.55">
+    <!-- Stream 1 -->
+    <path d="M 40 245 Q 300 185, 600 225 T 1160 195" stroke="#38bdf8" stroke-width="2" stroke-dasharray="10 14">
+      <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+    <!-- Stream 2 -->
+    <path d="M 40 65 Q 320 115, 620 75 T 1160 105" stroke="#818cf8" stroke-width="2" stroke-dasharray="8 16">
+      <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="2.8s" repeatCount="indefinite"/>
+    </path>
+    <!-- Stream 3 -->
+    <path d="M 80 155 Q 360 130, 640 165 T 1120 145" stroke="#34d399" stroke-width="1.5" stroke-dasharray="6 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="1.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Signal Pulses (Left & Right) -->
+  <g fill="none" stroke="#38bdf8" stroke-width="2">
+    <circle cx="110" cy="150" r="14" opacity="0.6">
+      <animate attributeName="r" values="12;34;12" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.1;0.7" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1090" cy="150" r="14" stroke="#34d399" opacity="0.6">
+      <animate attributeName="r" values="12;34;12" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0.1;0.7" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title Card (Ensures Title & Subtitle are always crisp and never occluded) -->
+  <rect x="140" y="58" width="920" height="184" rx="14" fill="url(#cardGrad)" stroke="url(#accentGrad)" stroke-width="1.5"/>
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="125" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+    Awesome Mobile Network Optimization SDK
+  </text>
+
+  <rect x="420" y="142" width="360" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <text x="600" y="178" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+    HTTP/3 &amp; QUIC Transport  •  Connection Migration  •  0-RTT  •  Mobile Telemetry
+  </text>
+
+  <text x="600" y="214" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="1.2">
+    CURATED SAAS PLATFORMS &amp; OPEN-SOURCE ECOSYSTEM
+  </text>
+</svg>
