@@ -57,7 +57,7 @@ The broader **Application Performance Monitoring (APM)** market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
 - **[OkHttp (Square)](https://github.com/square/okhttp)** [![Stars](https://img.shields.io/github/stars/square/okhttp?style=social&color=white)](https://github.com/square/okhttp/stargazers)  
   Industry-standard open-source HTTP/2 and HTTP/1.1 client for Android and Kotlin Multiplatform featuring transparent GZIP, connection pooling, and response caching.
